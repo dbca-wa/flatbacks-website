@@ -21,7 +21,7 @@
     "drupal/admin_toolbar": "^3.6",
     "drupal/back_to_top": "^3.0",
     "drupal/backup_migrate": "^5.1",
-    "drupal/better_exposed_filters": "^7.2",
+    "drupal/better_exposed_filters": "^8.0",
     "drupal/colorbox": "^2.2",
     "drupal/colorbox_inline": "^2.1",
     "drupal/contact": "^1.0",
